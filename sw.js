@@ -1,4 +1,4 @@
-const CACHE='bgmplayer-v9';
+const CACHE='bgmplayer-v10'; // 2.5 관제탑 통계 자리
 const ASSETS=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon.png'];
 
 self.addEventListener('install',e=>{
